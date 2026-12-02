@@ -42,6 +42,10 @@ def target_at(now):
 
 
 def is_current(receipt, target):
+    # This export contains superseded BTC/ETH close history. Ask the private
+    # publisher to rebuild even when its intraday slot already matches.
+    if (receipt.get('files') or {}).get('history.json') == '78591c32a581831aa6a42fe96851d02c3a917eeae959dee38e305001bba30ba0':
+        return False
     return (receipt.get('publisher') == 'github-actions' and receipt.get('kind') == 'main'
             and receipt.get('mode') == target[0] and isinstance(receipt.get('logical_slot'), str)
             and receipt['logical_slot'] >= target[1])
