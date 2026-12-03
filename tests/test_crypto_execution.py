@@ -75,14 +75,36 @@ class CryptoExecutionTests(unittest.TestCase):
         registry = base_registry()
         registry["instruments"].append(item)
         equity = {"instrument_id": "ARCX:BTC", "sentinel": "preserve this payload"}
-        sessions = [updater.Session(date(2026, 12, 1), 100, .01, runup=.02, market_calendar="24X7") for _ in range(80)]
+        # The production preflight must not depend on wall-clock archive freshness.
+        now = datetime(2026, 12, 2, 6, tzinfo=updater.UTC)
+        last_complete = date(2026, 12, 1)
+        sessions = [
+            updater.Session(last_complete - timedelta(days=i), 100, .01, runup=.02, market_calendar="24X7")
+            for i in reversed(range(80))
+        ]
         candidate = updater.CandidateResult(10, .0025, .008, [1., 2.], [.9, 1.], .1)
         with tempfile.TemporaryDirectory() as temp:
             rp, out = Path(temp) / "registry.json", Path(temp) / "params.json"
             write_registry(rp, registry)
             out.write_text(json.dumps({"schema_version": 3, "instruments": {"ARCX:BTC": equity}}))
+            original = out.read_bytes()
             argv = ["update_execution_params.py", "--force", "--calendar", "24X7", "--registry", str(rp), "--output", str(out)]
-            with patch.object(sys, "argv", argv), patch.object(updater, "crypto_instrument", return_value=item), patch.object(updater, "download_bars", return_value=[]), patch.object(updater, "build_sessions", return_value=sessions), patch.object(updater, "choose_candidate", return_value=candidate):
+            with (
+                patch.object(sys, "argv", argv),
+                patch.object(updater, "datetime", wraps=datetime) as clock,
+                patch.object(updater, "crypto_instrument", return_value=item),
+                patch.object(updater, "download_bars", return_value=[]),
+                patch.object(updater, "build_sessions", return_value=sessions) as build,
+                patch.object(updater, "choose_candidate", return_value=candidate) as choose,
+            ):
+                clock.now.side_effect = lambda tz: now.astimezone(tz)
+                # A missing newest session must still fail closed, without publishing.
+                build.return_value = sessions[:-1]
+                with self.assertRaisesRegex(RuntimeError, "expected 2026-12-01"):
+                    updater.main()
+                self.assertEqual(out.read_bytes(), original)
+                choose.assert_not_called()
+                build.return_value = sessions
                 self.assertEqual(updater.main(), 0)
             payload = json.loads(out.read_text())
             self.assertEqual(payload["instruments"]["ARCX:BTC"], equity)
