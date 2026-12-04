@@ -1,19 +1,54 @@
 {
   "schema_version": 3,
   "edition": "model-posterior",
-  "run_kind": "close",
-  "scheduled_close_as_of": "2026-12-03",
+  "run_kind": "live",
+  "scheduled_close_as_of": null,
   "forecast_anchor": "completed_daily_close",
-  "legacy_forecast_anchor": "latest_close",
-  "generated_at": "2026-12-03T20:31:37-05:00",
-  "run_date": "2026-12-03",
-  "data_as_of": "2026-12-03",
+  "legacy_forecast_anchor": "latest_live_spot",
+  "generated_at": "2026-12-04T08:33:04-05:00",
+  "run_date": "2026-12-04",
+  "data_as_of": "2026-12-04",
   "data_age_days": 0,
   "masked": true,
   "static": true,
-  "live_intraday": false,
+  "live_intraday": true,
   "policy_week_cadence": "Monday 00:00 UTC (Sunday 20:00 EDT / 19:00 EST)",
-  "close_reference": {},
+  "close_reference": {
+    "BTC": {
+      "price": 52752.73,
+      "target_fraction": 0.9279,
+      "cash_fraction": 0.0721,
+      "reserve_fraction": 0.2,
+      "bull_mode": true,
+      "tail_spent_fraction": 0.0,
+      "redeploy_spent_fraction": 0.3742,
+      "raw_posterior_target_fraction": 0.6197,
+      "median_low": 41786.4,
+      "median_timing": "2026-12-17",
+      "as_of": "2026-12-03",
+      "top_phase": "inactive",
+      "top_risk": "LOW",
+      "active_distribution": false,
+      "top_keep": 1.0
+    },
+    "ETH": {
+      "price": 1611.6,
+      "target_fraction": 1.0,
+      "cash_fraction": 0.0,
+      "reserve_fraction": 0.3,
+      "bull_mode": true,
+      "tail_spent_fraction": 0.0,
+      "redeploy_spent_fraction": 0.3568,
+      "raw_posterior_target_fraction": 0.6914,
+      "median_low": 1580.17,
+      "median_timing": "2026-12-17",
+      "as_of": "2026-12-03",
+      "top_phase": "inactive",
+      "top_risk": "LOW",
+      "active_distribution": false,
+      "top_keep": 1.0
+    }
+  },
   "model_posteriors": {
     "BTC": {
       "asset": "BTC",
@@ -23,24 +58,24 @@
         "validated_market_probability": false,
         "timing_is_joint_with_price": false
       },
-      "as_of": "2026-12-03",
-      "spot": 52752.73,
-      "median_low": 41786.4014,
-      "price_sigma_log": 0.237236,
-      "date_sigma_days": 84.113932,
+      "as_of": "2026-12-04",
+      "spot": 52385.0,
+      "median_low": 41694.173136,
+      "price_sigma_log": 0.236352,
+      "date_sigma_days": 83.912214,
       "price_quantiles": {
-        "p10": 32429.167366,
-        "p25": 37885.991861,
-        "p50": 44097.287682,
-        "p75": 52752.73,
-        "p90": 52752.73
+        "p10": 32388.17016,
+        "p25": 37816.176532,
+        "p50": 43991.135401,
+        "p75": 52385.0,
+        "p90": 52385.0
       },
       "raw_price_quantiles": {
-        "p10": 30831.639374,
-        "p25": 35607.562239,
-        "p50": 41786.4014,
-        "p75": 49037.430033,
-        "p90": 52752.73
+        "p10": 30798.458163,
+        "p25": 35550.160024,
+        "p50": 41694.173136,
+        "p75": 48900.035116,
+        "p90": 52385.0
       },
       "price_distribution_basis": "calibrated_reliability_curve",
       "price_distribution_calibration": {
@@ -105,27 +140,27 @@
         }
       },
       "date_quantiles": {
-        "p10": "2026-12-03",
-        "p25": "2026-12-03",
-        "p50": "2026-12-17",
-        "p75": "2027-02-12",
-        "p90": "2027-04-04"
+        "p10": "2026-12-04",
+        "p25": "2026-12-04",
+        "p50": "2026-12-18",
+        "p75": "2027-02-13",
+        "p90": "2027-04-05"
       },
       "probabilities": {
-        "low_below_spot": 0.873066,
-        "already_seen_or_shallow": 0.126934,
-        "down_10": 0.683191,
-        "down_20": 0.369242,
-        "down_30": 0.264424,
-        "down_40": 0.111273
+        "low_below_spot": 0.871706,
+        "already_seen_or_shallow": 0.128294,
+        "down_10": 0.678851,
+        "down_20": 0.3631,
+        "down_30": 0.258087,
+        "down_40": 0.109822
       },
       "raw_probabilities": {
-        "low_below_spot": 0.837032,
-        "down_10": 0.704786,
-        "down_20": 0.516645,
-        "down_30": 0.301138,
-        "down_40": 0.120818,
-        "already_seen_or_shallow": 0.162968
+        "low_below_spot": 0.832918,
+        "down_10": 0.698462,
+        "down_20": 0.508634,
+        "down_30": 0.293453,
+        "down_40": 0.115939,
+        "already_seen_or_shallow": 0.167082
       },
       "calibration": {
         "type": "fixed-bin-monotone-shrinkage",
@@ -427,61 +462,61 @@
         "role": "legacy_policy_reference_not_validated_allocation",
         "loss_basis": "loss_as_fraction_of_initial_capital",
         "score_input_now_fraction": 0.8,
-        "model_now_fraction": 0.619724,
+        "model_now_fraction": 0.623605,
         "working_fraction": 0.8,
-        "remaining_working_fraction": 0.180276,
+        "remaining_working_fraction": 0.176395,
         "reserve_fraction": 0.2,
         "hard_reserve_fraction": 0.2,
-        "cash_not_deployed_fraction": 0.380276,
-        "tactical_holdback_fraction": 0.027041,
+        "cash_not_deployed_fraction": 0.376395,
+        "tactical_holdback_fraction": 0.026459,
         "best_row": {
           "label": "wait",
           "target_fraction": 0.0,
           "expected_mark_to_low": 0.0,
-          "wait_regret": 0.080832,
+          "wait_regret": 0.082873,
           "deep_leg_regret": 0.0,
-          "score": 0.080832
+          "score": 0.082873
         },
         "rows": [
           {
             "label": "wait",
             "target_fraction": 0.0,
             "expected_mark_to_low": 0.0,
-            "wait_regret": 0.080832,
+            "wait_regret": 0.082873,
             "deep_leg_regret": 0.0,
-            "score": 0.080832
+            "score": 0.082873
           },
           {
             "label": "starter",
             "target_fraction": 0.2,
-            "expected_mark_to_low": 0.040636,
-            "wait_regret": 0.060624,
-            "deep_leg_regret": 0.103329,
-            "score": 0.204589
+            "expected_mark_to_low": 0.039978,
+            "wait_regret": 0.062155,
+            "deep_leg_regret": 0.101727,
+            "score": 0.203859
           },
           {
             "label": "model target",
-            "target_fraction": 0.619724,
-            "expected_mark_to_low": 0.125916,
-            "wait_regret": 0.018215,
-            "deep_leg_regret": 0.320177,
-            "score": 0.464308
+            "target_fraction": 0.623605,
+            "expected_mark_to_low": 0.124652,
+            "wait_regret": 0.018273,
+            "deep_leg_regret": 0.317186,
+            "score": 0.460111
           },
           {
             "label": "score-input target",
             "target_fraction": 0.8,
-            "expected_mark_to_low": 0.162545,
+            "expected_mark_to_low": 0.159911,
             "wait_regret": 0.0,
-            "deep_leg_regret": 0.413316,
-            "score": 0.575861
+            "deep_leg_regret": 0.406907,
+            "score": 0.566818
           },
           {
             "label": "full working",
             "target_fraction": 0.8,
-            "expected_mark_to_low": 0.162545,
+            "expected_mark_to_low": 0.159911,
             "wait_regret": 0.0,
-            "deep_leg_regret": 0.413316,
-            "score": 0.575861
+            "deep_leg_regret": 0.406907,
+            "score": 0.566818
           }
         ]
       },
@@ -496,21 +531,21 @@
         "event_n": 6,
         "daily_trigger_n": 343,
         "analogue_n": 3,
-        "analogue_effective_n": 2.999989,
-        "price_band_pct": 0.531553,
+        "analogue_effective_n": 2.999984,
+        "price_band_pct": 0.527366,
         "date_window_days": 98
       },
       "forecast_source": "valuation-state",
       "legacy_reference": {
-        "price": 40380.81519,
-        "date": "2027-02-05",
+        "price": 40022.029705,
+        "date": "2027-02-09",
         "reg_weight": 0.55,
         "ana_weight": 0.45,
-        "implied_decline": -0.234527,
-        "lo_price": 33054.345246,
-        "hi_price": 46370.728969,
-        "lo_date": "2026-12-30",
-        "hi_date": "2027-03-17"
+        "implied_decline": -0.236002,
+        "lo_price": 32857.710156,
+        "hi_price": 45937.312095,
+        "lo_date": "2027-01-01",
+        "hi_date": "2027-03-19"
       }
     },
     "ETH": {
@@ -521,24 +556,24 @@
         "validated_market_probability": false,
         "timing_is_joint_with_price": false
       },
-      "as_of": "2026-12-03",
-      "spot": 1611.6,
-      "median_low": 1580.171498,
-      "price_sigma_log": 0.21169,
-      "date_sigma_days": 95.29298,
+      "as_of": "2026-12-04",
+      "spot": 1588.47,
+      "median_low": 1568.270508,
+      "price_sigma_log": 0.21019,
+      "date_sigma_days": 95.287271,
       "price_quantiles": {
-        "p10": 1163.486768,
-        "p25": 1302.537369,
-        "p50": 1464.066954,
-        "p75": 1611.6,
-        "p90": 1611.6
+        "p10": 1157.231633,
+        "p25": 1294.49864,
+        "p50": 1453.826427,
+        "p75": 1588.47,
+        "p90": 1588.47
       },
       "raw_price_quantiles": {
-        "p10": 1204.712808,
-        "p25": 1369.917297,
-        "p50": 1580.171498,
-        "p75": 1611.6,
-        "p90": 1611.6
+        "p10": 1197.940405,
+        "p25": 1360.976207,
+        "p50": 1568.270508,
+        "p75": 1588.47,
+        "p90": 1588.47
       },
       "price_distribution_basis": "calibrated_reliability_curve",
       "price_distribution_calibration": {
@@ -603,27 +638,27 @@
         }
       },
       "date_quantiles": {
-        "p10": "2026-12-03",
-        "p25": "2026-12-03",
-        "p50": "2026-12-17",
-        "p75": "2027-02-19",
-        "p90": "2027-04-18"
+        "p10": "2026-12-04",
+        "p25": "2026-12-04",
+        "p50": "2026-12-18",
+        "p75": "2027-02-20",
+        "p90": "2027-04-19"
       },
       "probabilities": {
-        "low_below_spot": 0.731739,
-        "already_seen_or_shallow": 0.268261,
-        "down_10": 0.335646,
+        "low_below_spot": 0.719126,
+        "already_seen_or_shallow": 0.280874,
+        "down_10": 0.330517,
         "down_20": 0.255662,
         "down_30": 0.136404,
         "down_40": 0.136404
       },
       "raw_probabilities": {
-        "low_below_spot": 0.537061,
-        "down_10": 0.342857,
-        "down_20": 0.168258,
-        "down_30": 0.055708,
-        "down_40": 0.010169,
-        "already_seen_or_shallow": 0.462939
+        "low_below_spot": 0.524275,
+        "down_10": 0.329833,
+        "down_20": 0.158476,
+        "down_30": 0.050917,
+        "down_40": 0.008908,
+        "already_seen_or_shallow": 0.475725
       },
       "calibration": {
         "type": "fixed-bin-monotone-shrinkage",
@@ -925,61 +960,61 @@
         "role": "legacy_policy_reference_not_validated_allocation",
         "loss_basis": "loss_as_fraction_of_initial_capital",
         "score_input_now_fraction": 0.7,
-        "model_now_fraction": 0.691407,
+        "model_now_fraction": 0.69562,
         "working_fraction": 0.7,
-        "remaining_working_fraction": 0.008593,
+        "remaining_working_fraction": 0.00438,
         "reserve_fraction": 0.3,
         "hard_reserve_fraction": 0.3,
-        "cash_not_deployed_fraction": 0.308593,
-        "tactical_holdback_fraction": 0.001289,
+        "cash_not_deployed_fraction": 0.30438,
+        "tactical_holdback_fraction": 0.000657,
         "best_row": {
           "label": "score-input target",
           "target_fraction": 0.7,
-          "expected_mark_to_low": 0.049447,
+          "expected_mark_to_low": 0.04638,
           "wait_regret": 0.0,
-          "deep_leg_regret": 0.117781,
-          "score": 0.167228
+          "deep_leg_regret": 0.110933,
+          "score": 0.157313
         },
         "rows": [
           {
             "label": "score-input target",
             "target_fraction": 0.7,
-            "expected_mark_to_low": 0.049447,
+            "expected_mark_to_low": 0.04638,
             "wait_regret": 0.0,
-            "deep_leg_regret": 0.117781,
-            "score": 0.167228
+            "deep_leg_regret": 0.110933,
+            "score": 0.157313
           },
           {
             "label": "full working",
             "target_fraction": 0.7,
-            "expected_mark_to_low": 0.049447,
+            "expected_mark_to_low": 0.04638,
             "wait_regret": 0.0,
-            "deep_leg_regret": 0.117781,
-            "score": 0.167228
+            "deep_leg_regret": 0.110933,
+            "score": 0.157313
           },
           {
             "label": "model target",
-            "target_fraction": 0.691407,
-            "expected_mark_to_low": 0.04884,
-            "wait_regret": 0.002546,
-            "deep_leg_regret": 0.116335,
-            "score": 0.167721
+            "target_fraction": 0.69562,
+            "expected_mark_to_low": 0.04609,
+            "wait_regret": 0.001334,
+            "deep_leg_regret": 0.110239,
+            "score": 0.157662
           },
           {
             "label": "starter",
             "target_fraction": 0.175,
-            "expected_mark_to_low": 0.012362,
-            "wait_regret": 0.155547,
-            "deep_leg_regret": 0.029445,
-            "score": 0.197355
+            "expected_mark_to_low": 0.011595,
+            "wait_regret": 0.159843,
+            "deep_leg_regret": 0.027733,
+            "score": 0.199172
           },
           {
             "label": "wait",
             "target_fraction": 0.0,
             "expected_mark_to_low": 0.0,
-            "wait_regret": 0.207397,
+            "wait_regret": 0.213125,
             "deep_leg_regret": 0.0,
-            "score": 0.207397
+            "score": 0.213125
           }
         ]
       },
@@ -995,21 +1030,21 @@
         "event_n": 9,
         "daily_trigger_n": 261,
         "analogue_n": 3,
-        "analogue_effective_n": 2.999964,
-        "price_band_pct": 0.399094,
+        "analogue_effective_n": 2.999831,
+        "price_band_pct": 0.393976,
         "date_window_days": 109
       },
       "forecast_source": "valuation-state",
       "legacy_reference": {
-        "price": 1158.076675,
-        "date": "2027-03-09",
+        "price": 1169.458361,
+        "date": "2027-03-19",
         "reg_weight": 0.35,
         "ana_weight": 0.65,
-        "implied_decline": -0.281412,
-        "lo_price": 874.309952,
-        "hi_price": 1306.741331,
-        "lo_date": "2027-01-18",
-        "hi_date": "2027-04-20"
+        "implied_decline": -0.263783,
+        "lo_price": 861.011064,
+        "hi_price": 1339.562222,
+        "lo_date": "2027-02-15",
+        "hi_date": "2027-04-21"
       }
     }
   },
@@ -1044,7 +1079,7 @@
         "last_attempt_at": null,
         "refresh_status": "verified",
         "error": null,
-        "live_spot": false
+        "live_spot": true
       },
       "ETH": {
         "last_observation": "2026-12-03",
@@ -1060,7 +1095,7 @@
         "last_attempt_at": null,
         "refresh_status": "verified",
         "error": null,
-        "live_spot": false
+        "live_spot": true
       },
       "SPX": {
         "last_observation": "2026-12-02",
@@ -1127,8 +1162,8 @@
         "live_spot": false
       },
       "DXY": {
-        "last_observation": "2026-12-03",
-        "age_days": 1,
+        "last_observation": "2026-12-04",
+        "age_days": 0,
         "max_age_days": 5,
         "status": "current",
         "source": "archive / legacy overlay; provenance not recorded",
@@ -1143,8 +1178,8 @@
         "live_spot": false
       },
       "XAU": {
-        "last_observation": "2026-12-03",
-        "age_days": 1,
+        "last_observation": "2026-12-04",
+        "age_days": 0,
         "max_age_days": 5,
         "status": "current",
         "source": "archive / legacy overlay; provenance not recorded",
@@ -1303,8 +1338,8 @@
         "live_spot": false
       },
       "GLD": {
-        "last_observation": "2026-12-03",
-        "age_days": 1,
+        "last_observation": "2026-12-04",
+        "age_days": 0,
         "max_age_days": 5,
         "status": "current",
         "source": "archive / legacy overlay; provenance not recorded",
@@ -1444,8 +1479,8 @@
     "BTC": {
       "forecast_status": "not_validated",
       "observed_low_survival": {
-        "probability": 0.16296761230490298,
-        "reason": null,
+        "probability": null,
+        "reason": "provisional_spot_below_closing_low_await_close",
         "basis": "raw_price_cdf_implication",
         "role": "legacy_valuation_scenario_mass_only",
         "calibrated": false,
@@ -1459,28 +1494,28 @@
         "known_peak_date": "2025-10-06",
         "reference_as_of": "2026-12-03",
         "reference_basis": "daily_close_since_running_ath",
-        "forecast_as_of": "2026-12-03",
-        "live_intraday": false,
-        "raw_median": 41786.40139965519,
-        "raw_sigma_log": 0.23723551537201915,
-        "raw_spot": 52752.73,
+        "forecast_as_of": "2026-12-04",
+        "live_intraday": true,
+        "raw_median": 41694.173136297206,
+        "raw_sigma_log": 0.23635159533278796,
+        "raw_spot": 52385.0,
         "parameter_source": "full_precision_posterior",
         "approximate": false
       },
-      "price": 52752.73,
+      "price": 52385.0,
       "policy_week_end": "2026-11-29",
       "target_fraction": 0.9279,
-      "raw_posterior_target_fraction": 0.6197,
+      "raw_posterior_target_fraction": 0.6236,
       "decision_probability_basis": "raw_structural",
       "working_fraction": 0.8,
       "reserve_fraction": 0.2,
-      "remaining_working_fraction": 0.1803,
-      "cash_not_deployed_fraction": 0.3803,
-      "tactical_holdback_fraction": 0.027,
+      "remaining_working_fraction": 0.1764,
+      "cash_not_deployed_fraction": 0.3764,
+      "tactical_holdback_fraction": 0.0265,
       "full_policy": {
         "target_fraction": 0.9279,
         "cash_fraction": 0.0721,
-        "raw_posterior_target_fraction": 0.6197,
+        "raw_posterior_target_fraction": 0.6236,
         "avg_cost": 73334.09,
         "bull_mode": true,
         "recovery_activation": {
@@ -1524,42 +1559,42 @@
         "price_improvement_spent_fraction": 0.0
       },
       "live_since_close": {
-        "close_as_of": null,
-        "close_price": null,
-        "price_delta_fraction": null,
-        "price_delta_pct": null,
-        "close_target_fraction": null,
-        "target_delta_fraction": null,
-        "target_delta_percentage_points": null,
-        "note": null
+        "close_as_of": "2026-12-03",
+        "close_price": 52752.73,
+        "price_delta_fraction": -0.006971,
+        "price_delta_pct": -0.697,
+        "close_target_fraction": 0.9279,
+        "target_delta_fraction": -3.3e-05,
+        "target_delta_percentage_points": -0.003,
+        "note": "Live intraday snapshot; close baseline is shown for comparison."
       },
       "future_low": {
         "basis": "raw_structural",
         "role": "legacy_valuation_scenario_only",
         "horizon_days": null,
         "validated": false,
-        "p10": 30831.64,
-        "p50": 41786.4,
-        "p90": 52752.73
+        "p10": 30798.46,
+        "p50": 41694.17,
+        "p90": 52385.0
       },
       "raw_future_low": {
         "basis": "raw_structural",
         "role": "legacy_valuation_scenario_only",
         "horizon_days": null,
-        "p10": 30831.64,
-        "p50": 41786.4,
-        "p90": 52752.73
+        "p10": 30798.46,
+        "p50": 41694.17,
+        "p90": 52385.0
       },
       "bottom_forecast": {
         "source": "valuation-state",
-        "model_price": 41786.4,
-        "model_date": "2026-12-17",
-        "model_lo_price": 30541.03,
-        "model_hi_price": 52752.73,
-        "model_lo_date": "2026-12-03",
-        "model_hi_date": "2027-03-11",
-        "reference_model_price": 40380.82,
-        "reference_model_date": "2027-02-05"
+        "model_price": 41694.17,
+        "model_date": "2026-12-18",
+        "model_lo_price": 30396.92,
+        "model_hi_price": 52385.0,
+        "model_lo_date": "2026-12-04",
+        "model_hi_date": "2027-03-12",
+        "reference_model_price": 40022.03,
+        "reference_model_date": "2027-02-09"
       },
       "timing": {
         "role": "diagnostic_only",
@@ -1568,13 +1603,13 @@
         "future_date_forecast_available": false,
         "historical_clock_expired": true,
         "probability_bottom_already_formed": null,
-        "p10": "2026-12-03",
-        "p50": "2026-12-17",
-        "p90": "2027-04-04",
+        "p10": "2026-12-04",
+        "p50": "2026-12-18",
+        "p90": "2027-04-05",
         "p50_kind": "minimum_horizon",
         "floor_bound": true,
         "minimum_horizon_days": 14,
-        "unconstrained_center": "2026-12-13",
+        "unconstrained_center": "2026-12-14",
         "distribution": null
       },
       "probabilities": {
@@ -1582,30 +1617,30 @@
         "role": "legacy_scenario_cdf_mass_not_validated_market_probability",
         "horizon_days": null,
         "validated": false,
-        "low_below_spot": 0.837032,
-        "down_10": 0.704786,
-        "down_20": 0.516645,
-        "down_30": 0.301138,
-        "down_40": 0.120818
+        "low_below_spot": 0.832918,
+        "down_10": 0.698462,
+        "down_20": 0.508634,
+        "down_30": 0.293453,
+        "down_40": 0.115939
       },
       "raw_probabilities": {
         "basis": "raw_structural",
         "role": "legacy_scenario_cdf_mass_not_validated_market_probability",
         "horizon_days": null,
-        "low_below_spot": 0.837032,
-        "down_10": 0.704786,
-        "down_20": 0.516645,
-        "down_30": 0.301138,
-        "down_40": 0.120818
+        "low_below_spot": 0.832918,
+        "down_10": 0.698462,
+        "down_20": 0.508634,
+        "down_30": 0.293453,
+        "down_40": 0.115939
       },
       "threshold_calibrated_probabilities": {
         "basis": "independent_threshold_reliability_curves",
         "role": "diagnostic_only",
-        "low_below_spot": 0.873066,
-        "down_10": 0.683191,
-        "down_20": 0.369242,
-        "down_30": 0.264424,
-        "down_40": 0.111273
+        "low_below_spot": 0.871706,
+        "down_10": 0.678851,
+        "down_20": 0.3631,
+        "down_30": 0.258087,
+        "down_40": 0.109822
       },
       "top_distribution": {
         "phase": "inactive",
@@ -1613,21 +1648,21 @@
         "active_distribution": false,
         "position_target": 1.0,
         "trim_fraction": 0.0,
-        "top_soon_probability": 0.072388,
-        "top_seen_probability": 0.441135,
-        "drawdown_26w_probability": 0.187713,
-        "drawdown_52w_probability": 0.331092,
-        "raw_drawdown_52w_probability": 0.26686,
+        "top_soon_probability": 0.067521,
+        "top_seen_probability": 0.448448,
+        "drawdown_26w_probability": 0.188157,
+        "drawdown_52w_probability": 0.331547,
+        "raw_drawdown_52w_probability": 0.267557,
         "drawdown_52w_probability_basis": "calibrated_reliability_curve",
         "trail_stop_pct": null,
         "stop_price": null,
         "components": {
-          "extension": 0.2753795768544734,
-          "trend_extension": 0.026198641675713244,
-          "blowoff": 0.012346148249890098,
+          "extension": 0.269174670487981,
+          "trend_extension": 0.02447037552859286,
+          "blowoff": 0.0027323242844475904,
           "ath_structure": 0.00025429703950436366,
-          "cycle_maturity": 0.996724487353561,
-          "legacy_heat": 1.2794301950619302e-08,
+          "cycle_maturity": 0.9967440177894751,
+          "legacy_heat": 1.0227921065905214e-08,
           "prior_ath_retest": 0.0,
           "euphoria_arm": 0.0
         }
@@ -1643,15 +1678,15 @@
         "event_n": 6,
         "daily_trigger_n": 343,
         "analogue_n": 3,
-        "analogue_effective_n": 2.9999891906476615,
-        "price_band_pct": 0.531553396810234,
+        "analogue_effective_n": 2.999983932239753,
+        "price_band_pct": 0.5273658026379078,
         "date_window_days": 98
       }
     },
     "ETH": {
       "forecast_status": "not_validated",
       "observed_low_survival": {
-        "probability": 0.5182713057600824,
+        "probability": 0.5040592330044193,
         "reason": null,
         "basis": "raw_price_cdf_implication",
         "role": "legacy_valuation_scenario_mass_only",
@@ -1666,28 +1701,28 @@
         "known_peak_date": "2025-08-22",
         "reference_as_of": "2026-12-03",
         "reference_basis": "daily_close_since_running_ath",
-        "forecast_as_of": "2026-12-03",
-        "live_intraday": false,
-        "raw_median": 1580.17149812795,
-        "raw_sigma_log": 0.2116904121665614,
-        "raw_spot": 1611.6,
+        "forecast_as_of": "2026-12-04",
+        "live_intraday": true,
+        "raw_median": 1568.2705080160047,
+        "raw_sigma_log": 0.21019027150052189,
+        "raw_spot": 1588.47,
         "parameter_source": "full_precision_posterior",
         "approximate": false
       },
-      "price": 1611.6,
+      "price": 1588.47,
       "policy_week_end": "2026-11-29",
       "target_fraction": 1.0,
-      "raw_posterior_target_fraction": 0.6914,
+      "raw_posterior_target_fraction": 0.6956,
       "decision_probability_basis": "raw_structural",
       "working_fraction": 0.7,
       "reserve_fraction": 0.3,
-      "remaining_working_fraction": 0.0086,
-      "cash_not_deployed_fraction": 0.3086,
-      "tactical_holdback_fraction": 0.0013,
+      "remaining_working_fraction": 0.0044,
+      "cash_not_deployed_fraction": 0.3044,
+      "tactical_holdback_fraction": 0.0007,
       "full_policy": {
         "target_fraction": 1.0,
         "cash_fraction": 0.0,
-        "raw_posterior_target_fraction": 0.6914,
+        "raw_posterior_target_fraction": 0.6956,
         "avg_cost": 2184.85,
         "bull_mode": true,
         "recovery_activation": {
@@ -1731,42 +1766,42 @@
         "price_improvement_spent_fraction": 0.0
       },
       "live_since_close": {
-        "close_as_of": null,
-        "close_price": null,
-        "price_delta_fraction": null,
-        "price_delta_pct": null,
-        "close_target_fraction": null,
-        "target_delta_fraction": null,
-        "target_delta_percentage_points": null,
-        "note": null
+        "close_as_of": "2026-12-03",
+        "close_price": 1611.6,
+        "price_delta_fraction": -0.014352,
+        "price_delta_pct": -1.435,
+        "close_target_fraction": 1.0,
+        "target_delta_fraction": 0.0,
+        "target_delta_percentage_points": 0.0,
+        "note": "Live intraday snapshot; close baseline is shown for comparison."
       },
       "future_low": {
         "basis": "raw_structural",
         "role": "legacy_valuation_scenario_only",
         "horizon_days": null,
         "validated": false,
-        "p10": 1204.71,
-        "p50": 1580.17,
-        "p90": 1611.6
+        "p10": 1197.94,
+        "p50": 1568.27,
+        "p90": 1588.47
       },
       "raw_future_low": {
         "basis": "raw_structural",
         "role": "legacy_valuation_scenario_only",
         "horizon_days": null,
-        "p10": 1204.71,
-        "p50": 1580.17,
-        "p90": 1611.6
+        "p10": 1197.94,
+        "p50": 1568.27,
+        "p90": 1588.47
       },
       "bottom_forecast": {
         "source": "valuation-state",
-        "model_price": 1580.17,
-        "model_date": "2026-12-17",
-        "model_lo_price": 980.96,
-        "model_hi_price": 1611.6,
-        "model_lo_date": "2026-12-03",
-        "model_hi_date": "2027-03-22",
-        "reference_model_price": 1158.08,
-        "reference_model_date": "2027-03-09"
+        "model_price": 1568.27,
+        "model_date": "2026-12-18",
+        "model_lo_price": 970.61,
+        "model_hi_price": 1588.47,
+        "model_lo_date": "2026-12-04",
+        "model_hi_date": "2027-03-23",
+        "reference_model_price": 1169.46,
+        "reference_model_date": "2027-03-19"
       },
       "timing": {
         "role": "diagnostic_only",
@@ -1775,13 +1810,13 @@
         "future_date_forecast_available": false,
         "historical_clock_expired": true,
         "probability_bottom_already_formed": null,
-        "p10": "2026-12-03",
-        "p50": "2026-12-17",
-        "p90": "2027-04-18",
+        "p10": "2026-12-04",
+        "p50": "2026-12-18",
+        "p90": "2027-04-19",
         "p50_kind": "minimum_horizon",
         "floor_bound": true,
         "minimum_horizon_days": 14,
-        "unconstrained_center": "2026-12-06",
+        "unconstrained_center": "2026-12-07",
         "distribution": null
       },
       "probabilities": {
@@ -1789,27 +1824,27 @@
         "role": "legacy_scenario_cdf_mass_not_validated_market_probability",
         "horizon_days": null,
         "validated": false,
-        "low_below_spot": 0.537061,
-        "down_10": 0.342857,
-        "down_20": 0.168258,
-        "down_30": 0.055708,
-        "down_40": 0.010169
+        "low_below_spot": 0.524275,
+        "down_10": 0.329833,
+        "down_20": 0.158476,
+        "down_30": 0.050917,
+        "down_40": 0.008908
       },
       "raw_probabilities": {
         "basis": "raw_structural",
         "role": "legacy_scenario_cdf_mass_not_validated_market_probability",
         "horizon_days": null,
-        "low_below_spot": 0.537061,
-        "down_10": 0.342857,
-        "down_20": 0.168258,
-        "down_30": 0.055708,
-        "down_40": 0.010169
+        "low_below_spot": 0.524275,
+        "down_10": 0.329833,
+        "down_20": 0.158476,
+        "down_30": 0.050917,
+        "down_40": 0.008908
       },
       "threshold_calibrated_probabilities": {
         "basis": "independent_threshold_reliability_curves",
         "role": "diagnostic_only",
-        "low_below_spot": 0.731739,
-        "down_10": 0.335646,
+        "low_below_spot": 0.719126,
+        "down_10": 0.330517,
         "down_20": 0.255662,
         "down_30": 0.136404,
         "down_40": 0.136404
@@ -1820,21 +1855,21 @@
         "active_distribution": false,
         "position_target": 1.0,
         "trim_fraction": 0.0,
-        "top_soon_probability": 0.036492,
-        "top_seen_probability": 0.155427,
-        "drawdown_26w_probability": 0.105254,
+        "top_soon_probability": 0.035558,
+        "top_seen_probability": 0.156916,
+        "drawdown_26w_probability": 0.100246,
         "drawdown_52w_probability": 0.326952,
-        "raw_drawdown_52w_probability": 0.143329,
+        "raw_drawdown_52w_probability": 0.138049,
         "drawdown_52w_probability_basis": "calibrated_reliability_curve",
         "trail_stop_pct": null,
         "stop_price": null,
         "components": {
-          "extension": 0.028997947574857987,
-          "trend_extension": 0.09409566311744567,
-          "blowoff": 0.0836801489203008,
+          "extension": 0.02822065877479423,
+          "trend_extension": 0.09150485512981123,
+          "blowoff": 0.04008484412993385,
           "ath_structure": 8.843728664847224e-07,
-          "cycle_maturity": 0.996724487353561,
-          "legacy_heat": 1.0853214620815476e-10,
+          "cycle_maturity": 0.9967440177894751,
+          "legacy_heat": 8.558275443579495e-11,
           "prior_ath_retest": 0.0,
           "euphoria_arm": 0.0
         }
@@ -1851,8 +1886,8 @@
         "event_n": 9,
         "daily_trigger_n": 261,
         "analogue_n": 3,
-        "analogue_effective_n": 2.9999644334383233,
-        "price_band_pct": 0.39909432755290347,
+        "analogue_effective_n": 2.999831035111286,
+        "price_band_pct": 0.39397642611607286,
         "date_window_days": 109
       }
     }
