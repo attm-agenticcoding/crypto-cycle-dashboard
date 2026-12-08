@@ -4,7 +4,7 @@
     "buy",
     "sell"
   ],
-  "generated_at": "2026-12-07T15:52:13.140108Z",
+  "generated_at": "2026-12-08T11:58:12.733251Z",
   "default_instrument_id": "ARCX:BTC",
   "instrument_count": 4,
   "instruments": {
@@ -46,31 +46,25 @@
       "enabled": true,
       "trade_side": "buy",
       "status": "minute-rolling",
-      "generated_at": "2026-12-05T09:20:53.180999Z",
-      "data_as_of": "2026-12-04",
+      "generated_at": "2026-12-08T11:58:12.733251Z",
+      "data_as_of": "2026-12-07",
       "market_proxy": "BTCUSDT",
       "execution_instrument": "Grayscale Bitcoin Mini Trust ETF (BTC)",
-      "lookback_sessions": 20,
+      "lookback_sessions": 10,
       "lookback_unit": "trading sessions",
-      "first_offset_pct": 0.35,
+      "first_offset_pct": 0.4,
       "spacing_pct": 0.95,
-      "expected_rungs_per_session": 2.65,
-      "zero_fill_probability": 0.05,
+      "expected_rungs_per_session": 2.7,
+      "zero_fill_probability": 0.2,
       "sample_sessions": 251,
       "walk_forward_weeks": 26,
-      "walk_forward_mean_implementation_shortfall_bps": -50.05,
-      "walk_forward_stderr_bps": 64.433,
-      "walk_forward_mean_passive_completion": 0.9206,
+      "walk_forward_mean_implementation_shortfall_bps": -71.221,
+      "walk_forward_stderr_bps": 67.457,
+      "walk_forward_mean_passive_completion": 0.933,
       "selection_rule": "common 26 completed weeks; paired excess-cost one-SE band; nearest prior within band",
       "excursion_measure": "drawdown",
       "completion_assumption": "unfilled weekly shares valued at next reference; no automatic broker execution",
       "session_samples": [
-        {
-          "date": "2026-07-30",
-          "drawdown_pct": 0.16531,
-          "runup_pct": 0.71439,
-          "next_reference_return_pct": -1.47768
-        },
         {
           "date": "2026-07-31",
           "drawdown_pct": 2.02644,
@@ -603,6 +597,12 @@
           "date": "2026-12-04",
           "drawdown_pct": 7.89756,
           "runup_pct": 0.31542,
+          "next_reference_return_pct": -9.96242
+        },
+        {
+          "date": "2026-12-07",
+          "drawdown_pct": 0.3882,
+          "runup_pct": 3.94439,
           "next_reference_return_pct": null
         }
       ],
@@ -621,9 +621,8 @@
         "selector_version": "common-week-paired-se-v1",
         "interpretation": "paired one-standard-error selection heuristic; not a significance or equivalence test",
         "candidate_count": 720,
-        "eligible_candidate_count": 154,
+        "eligible_candidate_count": 60,
         "common_scoring_weeks": [
-          "2026-06-01",
           "2026-06-08",
           "2026-06-15",
           "2026-06-22",
@@ -648,36 +647,37 @@
           "2026-11-02",
           "2026-11-09",
           "2026-11-16",
-          "2026-11-23"
+          "2026-11-23",
+          "2026-11-30"
         ],
         "scoring_week_count": 26,
         "minimum_band_bps": 0.25,
         "raw_minimum": {
           "lookback_sessions": 10,
-          "first_offset_pct": 0.2,
-          "spacing_pct": 1.0,
-          "mean_cost_bps": -61.07016950125665
+          "first_offset_pct": 0.4,
+          "spacing_pct": 0.9,
+          "mean_cost_bps": -78.1931578601645
         },
         "adopted": {
-          "lookback_sessions": 20,
-          "first_offset_pct": 0.35,
+          "lookback_sessions": 10,
+          "first_offset_pct": 0.4,
           "spacing_pct": 0.95,
-          "mean_cost_bps": -50.050472143992394,
-          "gap_to_raw_minimum_bps": 11.019697357264258,
-          "paired_standard_error_bps": 12.346912243500634,
-          "allowed_gap_bps": 12.346912243500634
+          "mean_cost_bps": -71.22063954536826,
+          "gap_to_raw_minimum_bps": 6.972518314796253,
+          "paired_standard_error_bps": 10.094886720680487,
+          "allowed_gap_bps": 10.094886720680487
         },
         "prior": {
           "lookback_sessions": 20,
           "first_offset_pct": 0.35,
           "spacing_pct": 0.95,
-          "mean_cost_bps": -50.050472143992394,
-          "gap_to_raw_minimum_bps": 11.019697357264258,
-          "paired_standard_error_bps": 12.346912243500634,
-          "allowed_gap_bps": 12.346912243500634,
-          "eligible": true
+          "mean_cost_bps": -58.63880052178929,
+          "gap_to_raw_minimum_bps": 19.554357338375215,
+          "paired_standard_error_bps": 14.983392611624026,
+          "allowed_gap_bps": 14.983392611624026,
+          "eligible": false
         },
-        "reason": "Prior retained within its paired excess-cost band",
+        "reason": "Prior excluded by paired excess-cost band; adopt nearest eligible candidate",
         "score_contract": "fixed weekly ladder and next-reference residual valuation; no spread, fees, queue or impact simulation",
         "prospective_validation": "not established; frozen shadow experiment is separate"
       },
@@ -720,31 +720,25 @@
           "enabled": true,
           "trade_side": "buy",
           "status": "minute-rolling",
-          "generated_at": "2026-12-05T09:20:53.180999Z",
-          "data_as_of": "2026-12-04",
+          "generated_at": "2026-12-08T11:58:12.733251Z",
+          "data_as_of": "2026-12-07",
           "market_proxy": "BTCUSDT",
           "execution_instrument": "Grayscale Bitcoin Mini Trust ETF (BTC)",
-          "lookback_sessions": 20,
+          "lookback_sessions": 10,
           "lookback_unit": "trading sessions",
-          "first_offset_pct": 0.35,
+          "first_offset_pct": 0.4,
           "spacing_pct": 0.95,
-          "expected_rungs_per_session": 2.65,
-          "zero_fill_probability": 0.05,
+          "expected_rungs_per_session": 2.7,
+          "zero_fill_probability": 0.2,
           "sample_sessions": 251,
           "walk_forward_weeks": 26,
-          "walk_forward_mean_implementation_shortfall_bps": -50.05,
-          "walk_forward_stderr_bps": 64.433,
-          "walk_forward_mean_passive_completion": 0.9206,
+          "walk_forward_mean_implementation_shortfall_bps": -71.221,
+          "walk_forward_stderr_bps": 67.457,
+          "walk_forward_mean_passive_completion": 0.933,
           "selection_rule": "common 26 completed weeks; paired excess-cost one-SE band; nearest prior within band",
           "excursion_measure": "drawdown",
           "completion_assumption": "unfilled weekly shares valued at next reference; no automatic broker execution",
           "session_samples": [
-            {
-              "date": "2026-07-30",
-              "drawdown_pct": 0.16531,
-              "runup_pct": 0.71439,
-              "next_reference_return_pct": -1.47768
-            },
             {
               "date": "2026-07-31",
               "drawdown_pct": 2.02644,
@@ -1277,6 +1271,12 @@
               "date": "2026-12-04",
               "drawdown_pct": 7.89756,
               "runup_pct": 0.31542,
+              "next_reference_return_pct": -9.96242
+            },
+            {
+              "date": "2026-12-07",
+              "drawdown_pct": 0.3882,
+              "runup_pct": 3.94439,
               "next_reference_return_pct": null
             }
           ],
@@ -1295,9 +1295,8 @@
             "selector_version": "common-week-paired-se-v1",
             "interpretation": "paired one-standard-error selection heuristic; not a significance or equivalence test",
             "candidate_count": 720,
-            "eligible_candidate_count": 154,
+            "eligible_candidate_count": 60,
             "common_scoring_weeks": [
-              "2026-06-01",
               "2026-06-08",
               "2026-06-15",
               "2026-06-22",
@@ -1322,36 +1321,37 @@
               "2026-11-02",
               "2026-11-09",
               "2026-11-16",
-              "2026-11-23"
+              "2026-11-23",
+              "2026-11-30"
             ],
             "scoring_week_count": 26,
             "minimum_band_bps": 0.25,
             "raw_minimum": {
               "lookback_sessions": 10,
-              "first_offset_pct": 0.2,
-              "spacing_pct": 1.0,
-              "mean_cost_bps": -61.07016950125665
+              "first_offset_pct": 0.4,
+              "spacing_pct": 0.9,
+              "mean_cost_bps": -78.1931578601645
             },
             "adopted": {
-              "lookback_sessions": 20,
-              "first_offset_pct": 0.35,
+              "lookback_sessions": 10,
+              "first_offset_pct": 0.4,
               "spacing_pct": 0.95,
-              "mean_cost_bps": -50.050472143992394,
-              "gap_to_raw_minimum_bps": 11.019697357264258,
-              "paired_standard_error_bps": 12.346912243500634,
-              "allowed_gap_bps": 12.346912243500634
+              "mean_cost_bps": -71.22063954536826,
+              "gap_to_raw_minimum_bps": 6.972518314796253,
+              "paired_standard_error_bps": 10.094886720680487,
+              "allowed_gap_bps": 10.094886720680487
             },
             "prior": {
               "lookback_sessions": 20,
               "first_offset_pct": 0.35,
               "spacing_pct": 0.95,
-              "mean_cost_bps": -50.050472143992394,
-              "gap_to_raw_minimum_bps": 11.019697357264258,
-              "paired_standard_error_bps": 12.346912243500634,
-              "allowed_gap_bps": 12.346912243500634,
-              "eligible": true
+              "mean_cost_bps": -58.63880052178929,
+              "gap_to_raw_minimum_bps": 19.554357338375215,
+              "paired_standard_error_bps": 14.983392611624026,
+              "allowed_gap_bps": 14.983392611624026,
+              "eligible": false
             },
-            "reason": "Prior retained within its paired excess-cost band",
+            "reason": "Prior excluded by paired excess-cost band; adopt nearest eligible candidate",
             "score_contract": "fixed weekly ladder and next-reference residual valuation; no spread, fees, queue or impact simulation",
             "prospective_validation": "not established; frozen shadow experiment is separate"
           }
@@ -1394,31 +1394,25 @@
           "enabled": true,
           "trade_side": "sell",
           "status": "minute-rolling",
-          "generated_at": "2026-12-05T09:20:53.180999Z",
-          "data_as_of": "2026-12-04",
+          "generated_at": "2026-12-08T11:58:12.733251Z",
+          "data_as_of": "2026-12-07",
           "market_proxy": "BTCUSDT",
           "execution_instrument": "Grayscale Bitcoin Mini Trust ETF (BTC)",
           "lookback_sessions": 30,
           "lookback_unit": "trading sessions",
-          "first_offset_pct": 0.5,
+          "first_offset_pct": 0.4,
           "spacing_pct": 0.8,
-          "expected_rungs_per_session": 1.1333,
-          "zero_fill_probability": 0.3667,
+          "expected_rungs_per_session": 1.4667,
+          "zero_fill_probability": 0.3,
           "sample_sessions": 251,
           "walk_forward_weeks": 26,
-          "walk_forward_mean_implementation_shortfall_bps": 90.231,
-          "walk_forward_stderr_bps": 61.322,
-          "walk_forward_mean_passive_completion": 0.8677,
+          "walk_forward_mean_implementation_shortfall_bps": 47.778,
+          "walk_forward_stderr_bps": 42.531,
+          "walk_forward_mean_passive_completion": 0.8924,
           "selection_rule": "common 26 completed weeks; paired excess-cost one-SE band; nearest prior within band",
           "excursion_measure": "runup",
           "completion_assumption": "unfilled weekly shares valued at next reference; no automatic broker execution",
           "session_samples": [
-            {
-              "date": "2026-07-30",
-              "drawdown_pct": 0.16531,
-              "runup_pct": 0.71439,
-              "next_reference_return_pct": -1.47768
-            },
             {
               "date": "2026-07-31",
               "drawdown_pct": 2.02644,
@@ -1951,6 +1945,12 @@
               "date": "2026-12-04",
               "drawdown_pct": 7.89756,
               "runup_pct": 0.31542,
+              "next_reference_return_pct": -9.96242
+            },
+            {
+              "date": "2026-12-07",
+              "drawdown_pct": 0.3882,
+              "runup_pct": 3.94439,
               "next_reference_return_pct": null
             }
           ],
@@ -1969,9 +1969,8 @@
             "selector_version": "common-week-paired-se-v1",
             "interpretation": "paired one-standard-error selection heuristic; not a significance or equivalence test",
             "candidate_count": 720,
-            "eligible_candidate_count": 139,
+            "eligible_candidate_count": 59,
             "common_scoring_weeks": [
-              "2026-06-01",
               "2026-06-08",
               "2026-06-15",
               "2026-06-22",
@@ -1996,36 +1995,37 @@
               "2026-11-02",
               "2026-11-09",
               "2026-11-16",
-              "2026-11-23"
+              "2026-11-23",
+              "2026-11-30"
             ],
             "scoring_week_count": 26,
             "minimum_band_bps": 0.25,
             "raw_minimum": {
-              "lookback_sessions": 30,
+              "lookback_sessions": 45,
               "first_offset_pct": 0.4,
-              "spacing_pct": 0.7,
-              "mean_cost_bps": 83.79562891194928
+              "spacing_pct": 0.8,
+              "mean_cost_bps": 44.47956814251765
             },
             "adopted": {
               "lookback_sessions": 30,
-              "first_offset_pct": 0.5,
+              "first_offset_pct": 0.4,
               "spacing_pct": 0.8,
-              "mean_cost_bps": 90.23105597350553,
-              "gap_to_raw_minimum_bps": 6.4354270615562665,
-              "paired_standard_error_bps": 8.631497759736002,
-              "allowed_gap_bps": 8.631497759736002
+              "mean_cost_bps": 47.77762810511036,
+              "gap_to_raw_minimum_bps": 3.2980599625927094,
+              "paired_standard_error_bps": 4.037782910828088,
+              "allowed_gap_bps": 4.037782910828088
             },
             "prior": {
               "lookback_sessions": 30,
               "first_offset_pct": 0.5,
               "spacing_pct": 0.8,
-              "mean_cost_bps": 90.23105597350553,
-              "gap_to_raw_minimum_bps": 6.4354270615562665,
-              "paired_standard_error_bps": 8.631497759736002,
-              "allowed_gap_bps": 8.631497759736002,
-              "eligible": true
+              "mean_cost_bps": 63.46136807740655,
+              "gap_to_raw_minimum_bps": 18.98179993488889,
+              "paired_standard_error_bps": 16.31274585923015,
+              "allowed_gap_bps": 16.31274585923015,
+              "eligible": false
             },
-            "reason": "Prior retained within its paired excess-cost band",
+            "reason": "Prior excluded by paired excess-cost band; adopt nearest eligible candidate",
             "score_contract": "fixed weekly ladder and next-reference residual valuation; no spread, fees, queue or impact simulation",
             "prospective_validation": "not established; frozen shadow experiment is separate"
           }
@@ -2070,31 +2070,25 @@
       "enabled": true,
       "trade_side": "buy",
       "status": "minute-rolling",
-      "generated_at": "2026-12-05T09:20:53.180999Z",
-      "data_as_of": "2026-12-04",
+      "generated_at": "2026-12-08T11:58:12.733251Z",
+      "data_as_of": "2026-12-07",
       "market_proxy": "ETHUSDT",
       "execution_instrument": "Grayscale Ethereum Staking Mini ETH Shares (ETH)",
       "lookback_sessions": 10,
       "lookback_unit": "trading sessions",
       "first_offset_pct": 0.4,
       "spacing_pct": 0.95,
-      "expected_rungs_per_session": 3.2,
+      "expected_rungs_per_session": 2.3,
       "zero_fill_probability": 0.0,
       "sample_sessions": 251,
       "walk_forward_weeks": 26,
-      "walk_forward_mean_implementation_shortfall_bps": -71.168,
-      "walk_forward_stderr_bps": 90.034,
+      "walk_forward_mean_implementation_shortfall_bps": -74.584,
+      "walk_forward_stderr_bps": 90.507,
       "walk_forward_mean_passive_completion": 0.9175,
       "selection_rule": "common 26 completed weeks; paired excess-cost one-SE band; nearest prior within band",
       "excursion_measure": "drawdown",
       "completion_assumption": "unfilled weekly shares valued at next reference; no automatic broker execution",
       "session_samples": [
-        {
-          "date": "2026-07-30",
-          "drawdown_pct": 0.26842,
-          "runup_pct": 0.95641,
-          "next_reference_return_pct": -1.67358
-        },
         {
           "date": "2026-07-31",
           "drawdown_pct": 2.00527,
@@ -2627,6 +2621,12 @@
           "date": "2026-12-04",
           "drawdown_pct": 4.3899,
           "runup_pct": 0.0576,
+          "next_reference_return_pct": -8.24056
+        },
+        {
+          "date": "2026-12-07",
+          "drawdown_pct": 0.56698,
+          "runup_pct": 2.43897,
           "next_reference_return_pct": null
         }
       ],
@@ -2645,9 +2645,8 @@
         "selector_version": "common-week-paired-se-v1",
         "interpretation": "paired one-standard-error selection heuristic; not a significance or equivalence test",
         "candidate_count": 720,
-        "eligible_candidate_count": 6,
+        "eligible_candidate_count": 12,
         "common_scoring_weeks": [
-          "2026-06-01",
           "2026-06-08",
           "2026-06-15",
           "2026-06-22",
@@ -2672,7 +2671,8 @@
           "2026-11-02",
           "2026-11-09",
           "2026-11-16",
-          "2026-11-23"
+          "2026-11-23",
+          "2026-11-30"
         ],
         "scoring_week_count": 26,
         "minimum_band_bps": 0.25,
@@ -2680,13 +2680,13 @@
           "lookback_sessions": 10,
           "first_offset_pct": 0.4,
           "spacing_pct": 0.95,
-          "mean_cost_bps": -71.16803312409377
+          "mean_cost_bps": -74.58396162693145
         },
         "adopted": {
           "lookback_sessions": 10,
           "first_offset_pct": 0.4,
           "spacing_pct": 0.95,
-          "mean_cost_bps": -71.16803312409377,
+          "mean_cost_bps": -74.58396162693145,
           "gap_to_raw_minimum_bps": 0.0,
           "paired_standard_error_bps": 0.0,
           "allowed_gap_bps": 0.25
@@ -2695,7 +2695,7 @@
           "lookback_sessions": 10,
           "first_offset_pct": 0.4,
           "spacing_pct": 0.95,
-          "mean_cost_bps": -71.16803312409377,
+          "mean_cost_bps": -74.58396162693145,
           "gap_to_raw_minimum_bps": 0.0,
           "paired_standard_error_bps": 0.0,
           "allowed_gap_bps": 0.25,
@@ -2744,31 +2744,25 @@
           "enabled": true,
           "trade_side": "buy",
           "status": "minute-rolling",
-          "generated_at": "2026-12-05T09:20:53.180999Z",
-          "data_as_of": "2026-12-04",
+          "generated_at": "2026-12-08T11:58:12.733251Z",
+          "data_as_of": "2026-12-07",
           "market_proxy": "ETHUSDT",
           "execution_instrument": "Grayscale Ethereum Staking Mini ETH Shares (ETH)",
           "lookback_sessions": 10,
           "lookback_unit": "trading sessions",
           "first_offset_pct": 0.4,
           "spacing_pct": 0.95,
-          "expected_rungs_per_session": 3.2,
+          "expected_rungs_per_session": 2.3,
           "zero_fill_probability": 0.0,
           "sample_sessions": 251,
           "walk_forward_weeks": 26,
-          "walk_forward_mean_implementation_shortfall_bps": -71.168,
-          "walk_forward_stderr_bps": 90.034,
+          "walk_forward_mean_implementation_shortfall_bps": -74.584,
+          "walk_forward_stderr_bps": 90.507,
           "walk_forward_mean_passive_completion": 0.9175,
           "selection_rule": "common 26 completed weeks; paired excess-cost one-SE band; nearest prior within band",
           "excursion_measure": "drawdown",
           "completion_assumption": "unfilled weekly shares valued at next reference; no automatic broker execution",
           "session_samples": [
-            {
-              "date": "2026-07-30",
-              "drawdown_pct": 0.26842,
-              "runup_pct": 0.95641,
-              "next_reference_return_pct": -1.67358
-            },
             {
               "date": "2026-07-31",
               "drawdown_pct": 2.00527,
@@ -3301,6 +3295,12 @@
               "date": "2026-12-04",
               "drawdown_pct": 4.3899,
               "runup_pct": 0.0576,
+              "next_reference_return_pct": -8.24056
+            },
+            {
+              "date": "2026-12-07",
+              "drawdown_pct": 0.56698,
+              "runup_pct": 2.43897,
               "next_reference_return_pct": null
             }
           ],
@@ -3319,9 +3319,8 @@
             "selector_version": "common-week-paired-se-v1",
             "interpretation": "paired one-standard-error selection heuristic; not a significance or equivalence test",
             "candidate_count": 720,
-            "eligible_candidate_count": 6,
+            "eligible_candidate_count": 12,
             "common_scoring_weeks": [
-              "2026-06-01",
               "2026-06-08",
               "2026-06-15",
               "2026-06-22",
@@ -3346,7 +3345,8 @@
               "2026-11-02",
               "2026-11-09",
               "2026-11-16",
-              "2026-11-23"
+              "2026-11-23",
+              "2026-11-30"
             ],
             "scoring_week_count": 26,
             "minimum_band_bps": 0.25,
@@ -3354,13 +3354,13 @@
               "lookback_sessions": 10,
               "first_offset_pct": 0.4,
               "spacing_pct": 0.95,
-              "mean_cost_bps": -71.16803312409377
+              "mean_cost_bps": -74.58396162693145
             },
             "adopted": {
               "lookback_sessions": 10,
               "first_offset_pct": 0.4,
               "spacing_pct": 0.95,
-              "mean_cost_bps": -71.16803312409377,
+              "mean_cost_bps": -74.58396162693145,
               "gap_to_raw_minimum_bps": 0.0,
               "paired_standard_error_bps": 0.0,
               "allowed_gap_bps": 0.25
@@ -3369,7 +3369,7 @@
               "lookback_sessions": 10,
               "first_offset_pct": 0.4,
               "spacing_pct": 0.95,
-              "mean_cost_bps": -71.16803312409377,
+              "mean_cost_bps": -74.58396162693145,
               "gap_to_raw_minimum_bps": 0.0,
               "paired_standard_error_bps": 0.0,
               "allowed_gap_bps": 0.25,
@@ -3418,31 +3418,25 @@
           "enabled": true,
           "trade_side": "sell",
           "status": "minute-rolling",
-          "generated_at": "2026-12-05T09:20:53.180999Z",
-          "data_as_of": "2026-12-04",
+          "generated_at": "2026-12-08T11:58:12.733251Z",
+          "data_as_of": "2026-12-07",
           "market_proxy": "ETHUSDT",
           "execution_instrument": "Grayscale Ethereum Staking Mini ETH Shares (ETH)",
           "lookback_sessions": 10,
           "lookback_unit": "trading sessions",
-          "first_offset_pct": 0.1,
+          "first_offset_pct": 0.35,
           "spacing_pct": 0.8,
           "expected_rungs_per_session": 1.9,
-          "zero_fill_probability": 0.1,
+          "zero_fill_probability": 0.2,
           "sample_sessions": 251,
           "walk_forward_weeks": 26,
-          "walk_forward_mean_implementation_shortfall_bps": 106.821,
-          "walk_forward_stderr_bps": 65.485,
-          "walk_forward_mean_passive_completion": 0.9203,
+          "walk_forward_mean_implementation_shortfall_bps": 64.613,
+          "walk_forward_stderr_bps": 60.857,
+          "walk_forward_mean_passive_completion": 0.8869,
           "selection_rule": "common 26 completed weeks; paired excess-cost one-SE band; nearest prior within band",
           "excursion_measure": "runup",
           "completion_assumption": "unfilled weekly shares valued at next reference; no automatic broker execution",
           "session_samples": [
-            {
-              "date": "2026-07-30",
-              "drawdown_pct": 0.26842,
-              "runup_pct": 0.95641,
-              "next_reference_return_pct": -1.67358
-            },
             {
               "date": "2026-07-31",
               "drawdown_pct": 2.00527,
@@ -3975,6 +3969,12 @@
               "date": "2026-12-04",
               "drawdown_pct": 4.3899,
               "runup_pct": 0.0576,
+              "next_reference_return_pct": -8.24056
+            },
+            {
+              "date": "2026-12-07",
+              "drawdown_pct": 0.56698,
+              "runup_pct": 2.43897,
               "next_reference_return_pct": null
             }
           ],
@@ -3993,9 +3993,8 @@
             "selector_version": "common-week-paired-se-v1",
             "interpretation": "paired one-standard-error selection heuristic; not a significance or equivalence test",
             "candidate_count": 720,
-            "eligible_candidate_count": 67,
+            "eligible_candidate_count": 26,
             "common_scoring_weeks": [
-              "2026-06-01",
               "2026-06-08",
               "2026-06-15",
               "2026-06-22",
@@ -4020,7 +4019,8 @@
               "2026-11-02",
               "2026-11-09",
               "2026-11-16",
-              "2026-11-23"
+              "2026-11-23",
+              "2026-11-30"
             ],
             "scoring_week_count": 26,
             "minimum_band_bps": 0.25,
@@ -4028,28 +4028,28 @@
               "lookback_sessions": 10,
               "first_offset_pct": 0.4,
               "spacing_pct": 0.4,
-              "mean_cost_bps": 97.03875424019044
+              "mean_cost_bps": 59.49965774449109
             },
             "adopted": {
               "lookback_sessions": 10,
-              "first_offset_pct": 0.1,
+              "first_offset_pct": 0.35,
               "spacing_pct": 0.8,
-              "mean_cost_bps": 106.82066530362418,
-              "gap_to_raw_minimum_bps": 9.781911063433746,
-              "paired_standard_error_bps": 12.434044526352046,
-              "allowed_gap_bps": 12.434044526352046
+              "mean_cost_bps": 64.61259838211296,
+              "gap_to_raw_minimum_bps": 5.11294063762188,
+              "paired_standard_error_bps": 7.055923005603665,
+              "allowed_gap_bps": 7.055923005603665
             },
             "prior": {
               "lookback_sessions": 10,
               "first_offset_pct": 0.1,
               "spacing_pct": 0.8,
-              "mean_cost_bps": 106.82066530362418,
-              "gap_to_raw_minimum_bps": 9.781911063433746,
-              "paired_standard_error_bps": 12.434044526352046,
-              "allowed_gap_bps": 12.434044526352046,
-              "eligible": true
+              "mean_cost_bps": 76.20819102359378,
+              "gap_to_raw_minimum_bps": 16.708533279102696,
+              "paired_standard_error_bps": 10.847467734260995,
+              "allowed_gap_bps": 10.847467734260995,
+              "eligible": false
             },
-            "reason": "Prior retained within its paired excess-cost band",
+            "reason": "Prior excluded by paired excess-cost band; adopt nearest eligible candidate",
             "score_contract": "fixed weekly ladder and next-reference residual valuation; no spread, fees, queue or impact simulation",
             "prospective_validation": "not established; frozen shadow experiment is separate"
           }
